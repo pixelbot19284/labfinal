@@ -6,4 +6,7 @@ set(CMAKE_CXX_STANDARD 20)
 add_executable(WeatherService main.cpp
         Service.h
         Weather.cpp
-        Weather.h)
+        Weather.h
+        XmlService.cpp
+        XmlService.h
+        pugixml.cpp)
