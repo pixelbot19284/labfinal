@@ -5,7 +5,6 @@
 int main() {
     try {
         XmlService xs;
-        // Используйте полный путь или скопируйте weather.xml в cmake-build-debug
         Weather w = xs.getWeather("/Users/danilivankov/Файлы/course1. Lab/введение в профессию/WeatherService/weather.xml");
         w.print();
     }
