@@ -4,8 +4,6 @@ project(WeatherService)
 set(CMAKE_CXX_STANDARD 20)
 
 add_executable(WeatherService main.cpp
+        Service.h
         Weather.cpp
-        Weather.h
-        Service.h)
-
-
+        Weather.h)
