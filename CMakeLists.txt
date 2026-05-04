@@ -12,4 +12,4 @@ add_executable(WeatherService main.cpp
         JsonService.h)
 
 
-target_link_libraries(WeatherService PRIVATE nlohmann_json::nlohmann_json)
+target_include_directories(WeatherService PRIVATE ${CMAKE_SOURCE_DIR})
